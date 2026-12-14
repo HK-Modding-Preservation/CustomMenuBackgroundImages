@@ -1,6 +1,15 @@
-# CustomMenuBackgroundImages
-this is a hollow knight mod that allows you to put a image that you want inside the images file,you can change your images in options-mods-{mod name} and there you choose the background that you want,or a random one from those that you have inside the images file
+# Custom Menu Background
 
-btw,it doesnt allow you to chose default backgrounds,sry,so if you want default backgrounds you will have to disable the mod
-also,when you start a game and you exit from it,the menu goes a little bit up,i wont fix it,if you want,you can see the code and fix it yourselfs,but,as i dont see it like a problem for myself,i wont fix it
-also,the mod wont have updates
+A Hollow Knight mod that adds your own images as menu styles.
+
+## How to use
+1. Install the mod (it requires SFCore, which Lumafly installs automatically).
+2. Launch the game once. The mod creates an `images` folder next to its `.dll`, inside `hollow_knight_Data/Managed/Mods/`.
+3. Put your images (.png, .jpg or .jpeg) in that `images` folder.
+4. Start the game and go to **Extras > Menu Style**. Each image appears there with its file name.
+
+## Notes
+- Images are detected when the game starts, so restart the game after adding new ones.
+- 1920x1080 (16:9) images are recommended. Other sizes are scaled to cover the screen.
+- The mod doesn't include any images.
+- The default menu styles are not affected.
